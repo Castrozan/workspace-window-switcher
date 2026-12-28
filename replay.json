@@ -1,0 +1,9 @@
+{
+  "surfaces": [
+    {
+      "name": "workspace-window-switcher",
+      "kind": "unrequested-changes",
+      "paths": [".", ":!*.lock", ":!package-lock.json"]
+    }
+  ]
+}
